@@ -1,0 +1,27 @@
+body {
+  background-color: #FDEBD3;
+}
+
+.list-group-item {
+  background-color: #FFF5EB;
+  border-color: #E8C4A0;
+}
+
+.card {
+  background-color: #FFF5EB;
+  border-color: #E8C4A0;
+}
+
+.form-control{
+  background-color: #FFF5EB;
+  border-color: #E8C4A0;
+}
+
+.rounded{
+  background-color: #FFF5EB;
+  border-color: #E8C4A0;
+}
+
+.form-control:hover{
+  background-color: #FFECD4;
+}

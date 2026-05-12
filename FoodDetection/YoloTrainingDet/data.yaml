@@ -1,0 +1,12 @@
+train: ../train/images
+val: ../valid/images
+
+nc: 45
+names: ['Apple -Green-', 'Apple -Red-', 'Asparagus', 'Banana', 'Bell Pepper', 'Boxed Food', 'Bread', 'Broccoli', 'Cabbage', 'Canned Fish', 'Canned Food', 'Cereal', 'Coffee', 'Condiment', 'Corn', 'Creamer', 'Garlic', 'Grains', 'Jar', 'Kiwi', 'Lemon', 'Lettuce', 'Meat', 'Meat -Red-', 'Mushrooms', 'Noodles', 'Oats', 'Orange', 'Peach', 'Peanut Butter', 'Pear', 'Pickled Food -Jar-', 'Popcorn', 'Potatoes -Package-', 'Raspberries', 'Rice', 'Sauce', 'Seasoning -Thin Package-', 'Snack', 'Soda', 'Squash', 'Strawberries', 'Water', 'Zucchini', 'Pizza']
+
+roboflow:
+  workspace: food-image-classification
+  project: food-imgae-yolo
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/food-image-classification/food-imgae-yolo/dataset/1
